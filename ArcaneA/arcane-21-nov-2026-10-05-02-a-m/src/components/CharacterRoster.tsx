@@ -700,7 +700,24 @@ const handleCreate = () => {
               <Download className="h-3.5 w-3.5" />
               Exportar
             </button>
+<button
+              type="button"
+              onClick={() => importFileRef.current?.click()}
+              title="Importar personaje desde archivo .txt o .json"
+              className="min-h-[34px] inline-flex items-center gap-1 rounded-lg px-2.5 text-xs font-medium text-[var(--arc-muted)] hover:bg-[var(--arc-raised)] hover:text-[var(--arc-text)] whitespace-nowrap shrink-0 transition-colors"
+            >
+              <Upload className="h-3.5 w-3.5" />
+              Importar
+            </button>
 
+            <button
+              type="button"
+              onClick={() => setShowPasteImport((v) => !v)}
+              title="Pegar código ARCANE1:... o JSON de un personaje"
+              className="min-h-[34px] inline-flex items-center gap-1 rounded-lg px-2.5 text-xs font-medium text-[var(--arc-accent)] hover:bg-[var(--arc-raised)] whitespace-nowrap shrink-0 transition-colors"
+            >
+              Pegar código
+            </button>
             <button
               type="button"
               onClick={handleCopyCode}
